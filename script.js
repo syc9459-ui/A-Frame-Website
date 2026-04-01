@@ -1,20 +1,22 @@
-import { animate } from 'https://esm.sh/animejs';
+//(THIS DOES NOT WORK!!)
 
-const { chars } = splitText('Sports are fun!', { words: false, chars: true });
+//import { animate } from 'https://esm.sh/animejs';
 
-animate(chars, {
-  // Property keyframes
-  y: [
-    { to: '-2.75rem', ease: 'outExpo', duration: 600 },
-    { to: 0, ease: 'outBounce', duration: 800, delay: 100 }
+//const { chars } = splitText('Sports are fun!', { words: false, chars: true });
+
+//animate(chars, {
+//  // Property keyframes
+//  y: [
+//    { to: '-2.75rem', ease: 'outExpo', duration: 600 },
+//    { to: 0, ease: 'outBounce', duration: 800, delay: 100 }
   ],
-  // Property specific parameters
-  rotate: {
-    from: '-1turn',
-    delay: 0
+//  // Property specific parameters
+//  rotate: {
+//    from: '-1turn',
+//    delay: 0
   },
-  delay: stagger(50),
-  ease: 'inOutCirc',
-  loopDelay: 1000,
-  loop: true
+ // delay: stagger(50),
+ // ease: 'inOutCirc',
+//  loopDelay: 1000,
+ // loop: true
 });
